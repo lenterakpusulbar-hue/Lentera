@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aplikasi Web Saya</title>
+    <style>
+        /* Menghilangkan margin dan padding default browser */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden; /* Mencegah scroll double pada container luar */
+        }
+
+        /* Container utama untuk memenuhi layar */
+        .full-screen-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Styling Iframe agar benar-benar penuh */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="full-screen-container">
+        <!-- GANTI URL DI BAWAH INI DENGAN URL WEB APP ANDA -->
+        <iframe 
+            src="https://script.google.com/macros/s/AKfycbw0DQqUO0vkmpF3RbYEBA1-mTNVMSi2SBuExXApXGnuxjXBXg2W4HRtrIg2WyCQfifj/exec" 
+            allow="geolocation; microphone; camera; clipboard-write"
+            title="Apps Script Content">
+            Browser Anda tidak mendukung iframe.
+        </iframe>
+    </div>
+
+</body>
+</html>
