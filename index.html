@@ -3,58 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- 1. Nama Aplikasi di Tab Browser -->
     <title>Lentera - KPU</title>
+    
+    <!-- 2. Logo KPU di Tab Browser (Favicon) -->
+    <link rel="icon" type="image/svg+xml" href="https://upload.wikimedia.org/wikipedia/commons/4/46/KPU_Logo.svg">
+    
     <style>
-        /* Menghilangkan margin dan padding default browser */
+        /* Menghilangkan margin dan padding default agar benar-benar penuh */
         body, html {
             margin: 0;
             padding: 0;
             height: 100%;
             width: 100%;
             overflow: hidden;
-            font-family: Arial, sans-serif;
+            background-color: #ffffff;
         }
 
-        /* Header Overlay agar tetap terlihat seperti aplikasi resmi */
-        .app-header {
+        /* Container iframe memenuhi seluruh layar tanpa potongan header */
+        .viewport-container {
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
-            height: 60px;
-            background-color: rgba(255, 255, 255, 0.9);
-            display: flex;
-            align-items: center;
-            padding: 0 20px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-            z-index: 10;
-            box-sizing: border-box;
+            height: 100%;
         }
 
-        .logo-kpu {
-            height: 40px;
-            margin-right: 15px;
-        }
-
-        .app-title {
-            font-size: 20px;
-            font-weight: bold;
-            color: #b5202e; /* Warna merah khas KPU */
-            letter-spacing: 1px;
-        }
-
-        /* Container utama untuk memenuhi layar */
-        .full-screen-container {
-            position: absolute;
-            top: 60px; /* Memberi ruang untuk header */
-            left: 0;
-            bottom: 0;
-            right: 0;
-            width: 100%;
-            height: calc(100% - 60px);
-        }
-
-        /* Styling Iframe agar benar-benar penuh */
+        /* Iframe mengambil 100% ruang container */
         iframe {
             width: 100%;
             height: 100%;
@@ -65,19 +41,12 @@
 </head>
 <body>
 
-    <!-- Header Identitas Aplikasi -->
-    <div class="app-header">
-        <!-- Logo KPU menggunakan gambar resmi dari Wikipedia/KPU sebagai placeholder -->
-        <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/KPU_Logo.svg" alt="Logo KPU" class="logo-kpu">
-        <div class="app-title">LENTERA</div>
-    </div>
-
-    <div class="full-screen-container">
+    <div class="viewport-container">
         <!-- GANTI URL DI BAWAH INI DENGAN URL WEB APP ANDA -->
         <iframe 
             src="https://script.google.com/macros/s/AKfycbw0DQqUO0vkmpF3RbYEBA1-mTNVMSi2SBuExXApXGnuxjXBXg2W4HRtrIg2WyCQfifj/exec" 
-            allow="geolocation; microphone; camera; clipboard-write"
-            title="Apps Script Content">
+            allow="geolocation; microphone; camera; clipboard-write; encrypted-media; midi; accelerometer; gyroscope; payment"
+            title="Lentera Apps Script Content">
             Browser Anda tidak mendukung iframe.
         </iframe>
     </div>
